@@ -1,5 +1,5 @@
 .barbershop .container{
-    background-image: linear-gradient(#21181491, #261c186b), url('/img/bg.png');
+    background-image: linear-gradient(#21181491, #261c186b), url('/img/bg.jpg');
     min-height: 1000px;
     background-repeat: repeat;
     background-size: cover;
