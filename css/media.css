@@ -1,0 +1,146 @@
+@media (max-width: 1367px) {
+  .fobox .container {
+    justify-content: center;
+  }
+}
+
+@media(max-width:1200px){
+  .portfolio__grid {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  form {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .comand-box {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .footer__email{
+    width: 100%;
+  }
+ 
+}
+
+@media (max-width: 992px) {
+  .header__right {
+    flex-direction: column;
+    gap: 9px;
+  }
+}
+
+@media (max-width:768px) {
+   .bisines__title{
+    font-size: 32px;
+  }
+  .header__logo{
+    gap: 10px;
+  }
+
+  .footer .container{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .work-box{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .header .container{
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+    
+  }
+  .header__logos{
+    margin-bottom: 20px;
+    position: relative;
+    top: -3px;
+  }
+  .comand-box-item{
+    width: 100%;
+  }
+  .comand-box-item img{
+    height: auto;
+  }
+  .bisines__title{
+    font-size: 24px;
+    width: 100%;
+  }
+  
+}
+
+@media (max-width:576px) {
+  .header__menu{
+    gap:15px;
+  }
+  .portfolio__item{
+    width: 100%;
+  }
+
+  .portfolio__block img{
+    width: 100%;
+  }
+
+  .header__menu .active{
+    text-decoration: none;
+  }
+
+  .portfolio{
+    padding-top: 30px;
+  }
+
+  .portfolio_button{
+    flex-wrap: wrap;
+  }
+  .header__logos{
+    font-size: 10px;
+  }
+  
+}
+@media (max-width:480px){
+  .fobox__item{
+    width: 100%;
+    height: auto;
+  }
+  .fobox__item-text{
+    width: 100%;
+  }
+  .fobox__item-title{
+    text-align: center;
+  }
+  .footer__btn{
+    width:100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width:420px){
+   
+   .header__logo{
+    flex-wrap: wrap;
+    justify-content: center;
+   }
+   .header__nav{
+    width:100%;
+   }
+   .header__logos{
+    margin-bottom: 0;
+    
+   }
+
+   .header__nav{
+    margin-bottom: 15px;
+   }
+   .header .container{
+    justify-content: center;
+   }
+
+   .header__menu{
+    justify-content: center;
+   }
+}
+
+

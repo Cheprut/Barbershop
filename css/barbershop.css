@@ -1,0 +1,70 @@
+.barbershop .container{
+    background-image: linear-gradient(#21181491, #261c186b), url('/img/bg.png');
+    min-height: 1000px;
+    background-repeat: repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 60px;
+    
+    
+}
+
+.barbershop_top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.barbershop{
+    background-color: var(--color-gray);
+}
+
+.barbershop_title {
+    font-family: 'Playfair Display';
+    font-weight: 700;
+    font-size: 70px;
+    color: #FFFFFF;
+
+    
+}
+
+.barbershop_text{
+    font-family: 'Playfair Display';
+    font-weight: 700;
+    font-size: 14px;
+    color: #FFFFFF; 
+    border: 1px solid #FFFFFF;
+    padding: 10px 25px;
+    display: inline-block;
+    margin-bottom: 29px;
+    
+}
+
+.barbershop_description{
+    font-family: "Fira Sans";
+    font-weight: 400;
+    font-size: 18px;
+    color: #EFE7E2;
+    line-height: 150%;
+
+}
+
+.barbershop_btn { 
+    font-family: 'Playfair Display';
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 152%;
+    padding: 19px 51px;
+    background-color: #FF6E40;
+    color: #FFFFFF;
+    border: none;
+}
+
+.barbershop_subtitle{
+    margin-right: 40px;
+    position: relative;
+    top: 10px;
+}
