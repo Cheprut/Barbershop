@@ -1,0 +1,95 @@
+.team .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #251d1a;
+  padding-top: 90px;
+  padding-bottom: 20px;
+}
+
+.team {
+  background-color: #3b322d;
+}
+
+.container_left {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.container_right {
+  display: flex;
+  gap: 20px;
+}
+
+.team_name {
+  font-size: 48px;
+  font-weight: 700;
+  color: #efe7e2;
+  line-height: 125%;
+}
+
+.team_picture {
+  position: relative;
+  left: -15px;
+}
+
+.team_descrip {
+  max-width: 280px;
+  font-family: "Fira Sans";
+  font-size: 18px;
+  font-weight: 400;
+  color: #b7aaa2;
+  line-height: 150%;
+}
+
+.team_descrip2 {
+  max-width: 263px;
+  font-family: "Fira Sans";
+  font-size: 18px;
+  font-weight: 400;
+  color: #b7aaa2;
+  line-height: 150%;
+  position: relative;
+  top: 20px;
+}
+
+.team_galery {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px 20px;
+  justify-content: space-between;
+}
+
+.team_galery img {
+  display: block;
+  width: calc(25% - 20px);
+}
+
+.see-all-btn {
+  background-color: #ff6e40;
+  width: 258px;
+  height: 68px;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Playfair Display";
+  display: flex;
+  gap: 10px;
+  border: none;
+  box-shadow: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn_next {
+  padding-top: 30px;
+  padding-bottom: 90px;
+}
+
+.btn_wrapper {
+  display: flex;
+  justify-content: center;
+}

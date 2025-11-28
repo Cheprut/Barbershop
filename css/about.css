@@ -9,6 +9,60 @@
     gap: 20px;
 }
 
+.about-title{
+    font-size: 48px;
+    font-family: "Fira Sans";
+    font-weight: 700;
+    line-height: 125%;
+    color: #FFFFFF;
+    padding-top: 120px;
+    text-align: center;
+    padding-bottom: 12px;
+}
+
+.about-info{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: ;
+    color: #EFE7E2;
+    font-family: "Fira Sans";
+    max-width: 580px; 
+    text-align: center;
+    margin: auto; 
+    padding-bottom: 60px;
+    
+}
+
+.about-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 60px;
+
+}
+
+.about-btn-orange {
+  padding: 15px 30px;
+  width: 700;
+  font-size: 20px;
+  background-color: #FF6E40; 
+  color: white; 
+  font-family: 'Playfair Display'
+}
+
+.about-btn-inst {
+  padding: 15px 30px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em; 
+  background-color: transparent;
+  color: white;
+  text-transform: uppercase;
+  border: 1px solid white;
+  font-family: 'Playfair Display'
+  
+}
+
 .about-gallery-item-1{
     grid-column: 1/span 2;
     grid-row: 1/span 1;

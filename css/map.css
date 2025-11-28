@@ -1,0 +1,33 @@
+.map {
+  background-image: url("../img/map.png");
+  background-size: cover;
+  padding: 60px 0;
+}
+
+.map_block {
+  background-color: #251d1a;
+  width: 480px;
+  padding: 65px 51px 91px 51px;
+}
+
+.contacts_topic {
+  font-family: "Fira Sans";
+  font-size: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  padding-bottom: 34px;
+}
+
+.contact-item-topic {
+  display: flex;
+  align-items: center;
+  gap: 31px;
+  padding-bottom: 25px;
+}
+
+.contact-item-title{
+  font-size:21px;
+  font-weight: 400;
+  line-height: 143%;
+  color: #FFFFFF;
+}

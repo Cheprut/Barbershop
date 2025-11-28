@@ -2,14 +2,12 @@
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 15px;
-  
 }
 
 body {
   font-family: "Fira Sans", sans-serif;
   font-family: 400;
 }
-
 
 .btn {
   width: 200px;
@@ -36,4 +34,3 @@ body {
   font-weight: <weight>;
   font-style: normal;
 } */
-

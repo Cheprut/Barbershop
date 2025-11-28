@@ -1,0 +1,98 @@
+.contact {
+  background-color: #ff6e40;
+  padding-top: 120px;
+  text-align: center;
+}
+
+.contact-block {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 24px;
+}
+
+.contact-title {
+  font-family: "Playfair Display";
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.contact-subtitle {
+  font-family: "Fira Sans";
+  font-size: 21px;
+  font-weight: 400;
+  color: #3b322d;
+  padding-top: 12px;
+  padding-bottom: 35px;
+}
+
+.contact-input {
+  width: 323px;
+  height: 68px;
+  background-color: #ff6e40;
+  border: 1px solid black;
+  padding-left: 20px;
+  font-family: "Fira Sans";
+
+}
+
+.contact-input::placeholder {
+  color: white; 
+  font-size: 16px;
+}
+
+.contact-submit {
+  width: 194px;
+  height: 68px;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Playfair Display";
+}
+
+
+.modal__checkbox {
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  position: absolute;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+  
+}
+
+.modal__checkbox:checked + .modal__checkboxlabel::before {
+   width: 16px;
+  height: 16px;
+  background-image: url("/img/check.svg");
+}
+
+.modal__checkboxlabel {
+  display: inline-flex; /* в один ряд */
+  align-items: center; /* по центру по вертикали */
+  gap: 4px; 
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: #EFE7E2;
+  margin-bottom: 68px;
+  flex-wrap: wrap;
+}
+
+.modal__checkboxlabel::before {
+  display: block;
+  width: 16px;
+  height: 15px;
+  border: 1px solid black;
+  border-radius: 2px;
+  content: "";
+}
+
+.modal__link{
+  color: #EFE7E2;
+  text-decoration: underline;
+}

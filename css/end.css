@@ -1,0 +1,36 @@
+.end-brown {
+  background-color:#251D1A;
+  
+
+}
+
+.end-text{
+    text-align: center;
+    font-size: 12px;
+    font-weight: 400;
+    color: #FFFFFF;
+    padding-top: 57px;
+    padding-bottom: 57px;
+    line-height: 134%;
+
+}
+
+.end-black{
+    background-color: black;
+}
+
+.end-credits{
+   text-align: center;
+    font-size: 12px;
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 134%;
+    padding-top: 41px;
+    padding-bottom: 57px; 
+    
+}
+
+.end-credits a {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
